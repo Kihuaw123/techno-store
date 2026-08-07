@@ -1,13 +1,13 @@
 import { Button, Navbar, NavbarBrand, NavbarCollapse, NavbarLink, NavbarToggle } from "flowbite-react";
-
+import { NavLink } from "react-router-dom";
 export default function Nav() {
   return (
     
     <Navbar fluid rounded className="bg-slate-900 text-white border-b border-slate-800 shadow-md">
       <NavbarBrand href="https://flowbite-react.com">
-        <img src="/favicon.svg" className="mr-3 h-6 sm:h-9" alt="Flowbite React Logo" />
+        <img src="./imgs/realidad-aumentada.png" className="mr-3 h-6 sm:h-9" alt="Flowbite React Logo" />
         <span className="self-center whitespace-nowrap text-xl font-semibold text-white">
-          Flowbite React
+          Techno Store
         </span>
       </NavbarBrand>
       <div className="flex md:order-2">
@@ -15,20 +15,20 @@ export default function Nav() {
         <NavbarToggle />
       </div>
       <NavbarCollapse>
-        <NavbarLink href="#" active className="text-blue-400 font-bold">
+        <NavbarLink as={NavLink} to="/" active>
           Home
         </NavbarLink>
-        <NavbarLink href="#" className="text-slate-300 hover:text-white">
+        <NavbarLink as={NavLink} to="about" active>
           About
         </NavbarLink>
         <NavbarLink href="#" className="text-slate-300 hover:text-white">
-          Services
+          Productos
         </NavbarLink>
         <NavbarLink href="#" className="text-slate-300 hover:text-white">
-          Pricing
+          Registro
         </NavbarLink>
         <NavbarLink href="#" className="text-slate-300 hover:text-white">
-          Contact
+          Contacto
         </NavbarLink>
       </NavbarCollapse>
     </Navbar>
