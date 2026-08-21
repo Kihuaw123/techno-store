@@ -4,6 +4,7 @@ import Nav from './components/Nav';
 import Home from './pages/Home';
 import About from './pages/About';
 import FooterComponent from './components/FooterComponent';
+import Products from './pages/Products';
 
 export default function App() {
   return (
@@ -13,6 +14,7 @@ export default function App() {
         <Routes>
           <Route path="/" element={<Home />} />
           <Route path="/about" element={<About />} />
+          <Route path="/products" element={<Products />} />
         </Routes>
       </div>
 
@@ -21,4 +23,3 @@ export default function App() {
     </div>
   );
 }
-

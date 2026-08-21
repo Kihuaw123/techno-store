@@ -1,5 +1,6 @@
 import { Button, Navbar, NavbarBrand, NavbarCollapse, NavbarLink, NavbarToggle } from "flowbite-react";
 import { NavLink } from "react-router-dom";
+import Carrito from "./Carrito";
 export default function Nav() {
   return (
     
@@ -21,7 +22,7 @@ export default function Nav() {
         <NavbarLink as={NavLink} to="about" active>
           About
         </NavbarLink>
-        <NavbarLink href="#" className="text-slate-300 hover:text-white">
+        <NavbarLink as={NavLink} to="/products" className="text-slate-300 hover:text-white">
           Productos
         </NavbarLink>
         <NavbarLink href="#" className="text-slate-300 hover:text-white">
@@ -29,6 +30,9 @@ export default function Nav() {
         </NavbarLink>
         <NavbarLink href="#" className="text-slate-300 hover:text-white">
           Contacto
+        </NavbarLink>
+        <NavbarLink href="#" className="text-slate-300 hover:text-white">
+          <span className="text-2xl"><Carrito /></span>
         </NavbarLink>
       </NavbarCollapse>
     </Navbar>
